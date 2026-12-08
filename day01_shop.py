@@ -5,4 +5,4 @@ total = price * quantity
 
 print("Prduct name: ", product_name)
 print("Qauntity:", quantity)
-print("Receipt: ", product_name,  "x", quantity, "=", total  )
+print("Receipt: ", product_name, "x", quantity, "=", total)
