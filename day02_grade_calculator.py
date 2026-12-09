@@ -9,7 +9,7 @@ while True:
     score = int(user_input)
 
     if score < 0 or score > 100:
-        print(f"Invalid score: {scores}", )
+        print(f"Invalid score: {score}", )
         continue
 
     scores.append(score)
@@ -25,9 +25,9 @@ else:
 
     if average >= 90:
         grade = "A"
-    elif average >= 80:
+    elif average >= 75:
         grade = "B"
-    elif average >= 70:
+    elif average >= 60:
         grade = "C"
     else:
         grade = "F"
