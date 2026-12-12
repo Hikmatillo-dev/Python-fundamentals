@@ -1,4 +1,4 @@
-scores = {"Ali": 92, "Vali": 67, "Dilnoza": 88, "Nodir": 59}
+scores = {"Ali": 92, "Vali": 67, "Dilnoza": 88, "Nodira": 59}
 
 if len(scores) == 0:
     print("No students")

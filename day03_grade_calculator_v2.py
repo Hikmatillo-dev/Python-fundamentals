@@ -37,7 +37,7 @@ while True:
     score = int(user_input)
 
     if score < 0 or score > 100:
-        print(f"Invalid score: {score}", )
+        print(f"Invalid score: {score}")
         continue
 
 

@@ -6,9 +6,9 @@ def add(a, b):
     return a + b
 
 
-def calculate_total(price, quantity, discount_persent=0):
+def calculate_total(price, quantity, discount_percent=0):
     subtotal = price * quantity
-    discount = subtotal * discount_persent / 100
+    discount = subtotal * discount_percent / 100
     return subtotal - discount
 
 
